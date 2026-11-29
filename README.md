@@ -96,7 +96,7 @@ The tests cover reading the report, handling bad or incomplete input, validating
 ## Known limitations
 
 - It reports one city and one day.
-- GitHub scheduled runs can start a few minutes late when it's busy. GitHub can also pause scheduled workflows in a repo with no activity for 60 days, so if the reports stop, check the Actions tab.
+- GitHub scheduled runs can start a few minutes late when it's busy. GitHub can also pause scheduled workflows in a repo with no activity for 60 days, so if the reports stop, I need to check the Actions tab.
 - Each run adds a commit, so the history grows by one entry a day.
 - The report is only saved as a file. It isn't sent anywhere.
 
@@ -110,7 +110,7 @@ The tests cover reading the report, handling bad or incomplete input, validating
 
 ## What I learned
 
-- What an API is, and how query parameters ask for specific data
+- Increased my knowledge about API's, and how query parameters ask for specific data
 - Reading JSON and using `async` / `await` to wait for a reply
 - Handling errors, timeouts and unexpected replies, and using exit codes
 - Scheduling with cron syntax

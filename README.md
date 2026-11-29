@@ -80,12 +80,6 @@ node --test
 
 The tests cover reading the report, handling bad or incomplete input, validating dates, and working out how old a report is, including across the clocks changing.
 
-## Customising it
-
-- **Another city:** change `LAT` and `LON` at the top of `weather.js`, and the `timezone` value in the URL.
-- **Another time:** change the `cron` line in `weather.yml`. The five fields are minute, hour, day of month, month and day of week. GitHub uses **UTC**, so `0 7 * * *` is 7am in the UK in winter and 8am in summer.
-- **More data:** add more values to the `daily=` part of the URL, such as `wind_speed_10m_max`, and add them to the report.
-
 ## Design decisions
 
 - **Failures are never silent.** If the API returns an error, doesn't answer within 10 seconds, or sends back something unexpected, the script exits with code 1. That makes the GitHub run show a red cross, and the previous report is left untouched.

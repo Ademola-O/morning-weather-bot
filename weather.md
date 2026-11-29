@@ -1,5 +1,5 @@
 # Morning weather report
-Date: 2026-11-28
-High: 10.4°C
-Low: 5.1°C
-Rain: 6.7 mm
+Date: 2026-11-29
+High: 11.1°C
+Low: 8°C
+Rain: 1.3 mm

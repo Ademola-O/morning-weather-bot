@@ -23,7 +23,7 @@ Rain: 0.6 mm
 
 ## How it works
 
-1. **The schedule.** A `cron` trigger (`0 7 * * *`) starts the workflow every day at 07:00 UTC.
+1. **The schedule.** A `cron` trigger (`17 5 * * *`) starts the workflow every day at 05:17 UTC.
 2. **A fresh machine.** GitHub starts a temporary Ubuntu machine, downloads this repo and installs Node.js.
 3. **The script.** `weather.js` builds a request to the [Open-Meteo](https://open-meteo.com) forecast API, asking for London's highest temperature, lowest temperature and total rainfall for today.
 4. **The reply.** It checks the request succeeded, turns the JSON reply into a JavaScript object, and checks the data has the shape it expects.

@@ -1,5 +1,5 @@
 # Morning weather report
-Date: 2026-12-05
-High: 10.9°C
-Low: 9.2°C
+Date: 2026-12-06
+High: 9.8°C
+Low: 8.7°C
 Rain: 0 mm

@@ -1,5 +1,5 @@
 # Morning weather report
-Date: 2026-12-31
-High: 6.9°C
-Low: 3.8°C
-Rain: 0.4 mm
+Date: 2027-01-01
+High: 4.6°C
+Low: 2.5°C
+Rain: 15.7 mm
